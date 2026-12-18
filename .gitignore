@@ -1,0 +1,8 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store
+
+# Local Obsidian preferences
+.obsidian/appearance.json
+.obsidian/core-plugins.json
